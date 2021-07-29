@@ -13,14 +13,6 @@
     * Video - Designer | Artist | Studio
 </details>
 
-## Types of NFTs:
-* Artwork - Graphics Artist/ Designer / Studio
-  * static art
-  * 3d art
-  * gen/nongen art
-* Music - Musician / Studio
-* physical access
-* Video / Designer / Artist / studio
 ---
 ## Front end:
 * Web/HTML/CSS/JS 
