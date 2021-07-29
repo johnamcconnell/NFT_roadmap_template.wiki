@@ -1,6 +1,6 @@
 [Markdown Guide](https://gist.github.com/joshuapekera/5730539)
-
-## types of NFTs:
+---
+## Types of NFTs:
 * Artwork - Graphics Artist/ Designer / Studio
   * static art
   * 3d art
@@ -8,26 +8,26 @@
 * Music - Musician / Studio
 * physical access
 * Video / Designer / Artist / studio
-
-##Front end:
+---
+## Front end:
 * Web/HTML/CSS/JS 
 * Hosting/Domain
 * Design/UI/UX (and the assets needed for the web design)
 * white papers
 * blog/promotion
-
-##Middleware:
+---
+## Middleware:
 * Web3 integration (JS?)
 * Wallet Integration (if not the same as web3 integration)
 * Mobile app/integration
-
-##Backend:
+---
+## Backend:
 * Database
 * Opensea API (or other marketplace like rarible)
 * Contract (Solidity)
 * Coin (project coin)
-
-##Community management:
+---
+## Community management:
 * Creator
 * PR
 * MODS
