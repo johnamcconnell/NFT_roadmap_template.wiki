@@ -1,6 +1,6 @@
 [Markdown Guide](https://gist.github.com/joshuapekera/5730539)
 
-##types of NFTs:
+## types of NFTs:
 * Artwork - Graphics Artist/ Designer / Studio
   * static art
   * 3d art
