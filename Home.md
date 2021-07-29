@@ -1,5 +1,18 @@
 [Markdown Guide](https://gist.github.com/joshuapekera/5730539)
 ---
+
+<details>
+  <summary>## Types of NFTs</summary>
+  
+  ## Artwork - Graphics Artist | Designer | Studio
+    * Static Art
+    * 3d Ary
+    * Gen/NonGen Art
+    * Music - Musician | Studio
+    * Physical Access
+    * Video - Designer | Artist | Studio
+</details>
+
 ## Types of NFTs:
 * Artwork - Graphics Artist/ Designer / Studio
   * static art
