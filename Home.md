@@ -2,9 +2,9 @@
 ---
 
 <details>
-  <summary>## Types of NFTs</summary>
+  <summary>Types of NFTs</summary>
   
-  ## Artwork - Graphics Artist | Designer | Studio
+  * Artwork - Graphics Artist | Designer | Studio
     * Static Art
     * 3d Ary
     * Gen/NonGen Art
