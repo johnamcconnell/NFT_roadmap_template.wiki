@@ -8,7 +8,7 @@
   * 3.2: develop website structure
   * 3.3: add css for visualisation
   * 3.4: add interactive elements (minus contract interaction)
-    </details>
+  </details>
 
 * Epic 4: develop smart contract
 * Epic 5: connect minting site to smart contract
