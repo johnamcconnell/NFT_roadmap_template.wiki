@@ -1,12 +1,12 @@
 {from Alina}
-Epic 1: get a clear idea of your roadmap
-Epic 2: start building community
-Epic 3: develop minting site
-Epic 4: develop smart contract
-Epic 5: connect minting site to smart contract
-Epic 6: ensure minting functions both on computer and mobile
-Epic 7: ensure generated token metadata is readable by opensea
-Epic 8: deploy contract
+* Epic 1: get a clear idea of your roadmap
+* Epic 2: start building community
+* Epic 3: develop minting site
+* Epic 4: develop smart contract
+* Epic 5: connect minting site to smart contract
+* Epic 6: ensure minting functions both on computer and mobile
+* Epic 7: ensure generated token metadata is readable by opensea
+* Epic 8: deploy contract
 
 And some more breakdown on larger tasks:
 
