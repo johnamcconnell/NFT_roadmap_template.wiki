@@ -1,7 +1,15 @@
 {from Alina}
 * Epic 1: get a clear idea of your roadmap
 * Epic 2: start building community
-* Epic 3: develop minting site
+* <details>
+  <summary>Epic 3: develop minting site</summary>
+  
+  * 3.1: design website
+  * 3.2: develop website structure
+  * 3.3: add css for visualisation
+  * 3.4: add interactive elements (minus contract interaction)
+    </details>
+
 * Epic 4: develop smart contract
 * Epic 5: connect minting site to smart contract
 * Epic 6: ensure minting functions both on computer and mobile
@@ -10,10 +18,7 @@
 
 And some more breakdown on larger tasks:
 
-3.1: design website
-3.2: develop website structure
-3.3: add css for visualisation
-3.4: add interactive elements (minus contract interaction)
+
 
 4.1: define key elements (like reserve for giveaways, price, reserving specific tokens, are giveaways airdroped, minted by recipient, minted in team wallet and sent later like GOO, royalties, split payment on withdrawal or not, etc...)
 4.2: develop the contract
